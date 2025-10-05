@@ -11,8 +11,8 @@ desarrollo.
  - Git
  - GitHub
  
-## Autor 
-Daniel Mancia - Estudiante de Desarrollo Web
+## Desarrollador 
+- [Daniel Mancia](https://github.com/DANIEL-MANCIA) - DevMadCode
  
 ## Fecha 
 Viernes 22 de Agosto 2025
